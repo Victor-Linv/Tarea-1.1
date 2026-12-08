@@ -33,8 +33,8 @@ El archivo .env real no se sube al repositorio (está en .gitignore). Se incluye
  - SSH (TCP)	22	Acceso remoto
  - HTTP (TCP)	80	Tráfico web
  - HTTPS (TCP)	443	Tráfico web seguro
-Crear una dirección IP elástica y asociarla a la instancia.
-Conectar por SSH:
+- Crear una dirección IP elástica y asociarla a la instancia.
+- Conectar por SSH:
 
 ssh -i vockey.pem ubuntu@<IP_ELASTICA>
 
