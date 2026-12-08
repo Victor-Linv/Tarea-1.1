@@ -9,7 +9,7 @@ En esta práctica se despliega una arquitectura web de un único servidor sobre 
  - PHP: lenguaje del lado del servidor
 
 ## 2.Estructura del repositorio
-.
+```text
 ├── README.md
 ├── conf
 │   └── 000-default.conf
@@ -21,7 +21,7 @@ En esta práctica se despliega una arquitectura web de un único servidor sobre 
     ├── .env.example
     ├── install_lamp.sh
     └── install_tools.sh
-
+```
 El archivo .env real no se sube al repositorio (está en .gitignore). Se incluye .env.example como plantilla.
 
 ## 3.Creación de la instancia EC2
